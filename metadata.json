@@ -1,0 +1,6 @@
+{
+  "name": "aklımda",
+  "description": "Günlük hatırlatıcılar, yapılacaklar listesi, takvim entegrasyonu, ilaç takibi ve not alma özelliklerine sahip kapsamlı bir kişisel asistan uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
