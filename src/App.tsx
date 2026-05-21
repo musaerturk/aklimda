@@ -40,13 +40,13 @@ function AppContent() {
 
   return (
     <div 
-      className="min-h-screen bg-[#f1f3f5] text-slate-900 transition-colors duration-300 font-sans flex items-center justify-center p-4 sm:p-8"
+      className="min-h-screen bg-[#f1f3f5] text-slate-900 transition-colors duration-300 font-sans flex items-center justify-center sm:p-8"
       style={{ 
         '--theme-color': settings.themeColor,
         fontSize: settings.fontSize === 'small' ? '0.875rem' : settings.fontSize === 'large' ? '1.125rem' : '1rem'
       } as React.CSSProperties}
     >
-      <div className="w-full max-w-md h-[844px] bg-white shadow-[0_32px_64px_-12px_rgba(0,0,0,0.1)] rounded-[3rem] flex flex-col overflow-hidden relative border border-white">
+      <div className="w-full h-screen sm:h-[844px] sm:max-w-md bg-white sm:shadow-[0_32px_64px_-12px_rgba(0,0,0,0.1)] sm:rounded-[3rem] flex flex-col overflow-hidden relative border-white">
         <main className="flex-1 overflow-y-auto pb-32 scroll-smooth scrollbar-hide bg-[#fbfcfd]">
           <AnimatePresence mode="wait">
             <motion.div

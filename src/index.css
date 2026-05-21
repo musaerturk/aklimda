@@ -15,7 +15,12 @@
 
 @layer base {
   body {
-    @apply font-sans text-slate-900 bg-[#fbfcfd] antialiased;
+    @apply font-sans text-slate-900 bg-[#fbfcfd] antialiased overscroll-none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button, a {
+    @apply select-none;
   }
 }
 
